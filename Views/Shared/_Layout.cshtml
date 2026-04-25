@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>Navbar & Footer</title>
+    <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+            }
+
+            /* NAVBAR */
+            .navbar {
+                background-color: #333;
+                padding: 15px 30px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+                .navbar h1 {
+                    color: white;
+                    margin: 0;
+                    font-size: 20px;
+                }
+
+            .nav-links a {
+                color: white;
+                text-decoration: none;
+                margin-left: 20px;
+                transition: 0.3s;
+            }
+
+                .nav-links a:hover {
+                    color: #00bcd4;
+                }
+
+            /* CONTENT */
+            .content {
+                padding: 50px;
+                text-align: center;
+            }
+
+            /* FOOTER */
+            .footer {
+                background-color: #222;
+                color: white;
+                text-align: center;
+                padding: 20px;
+                position: fixed;
+                bottom: 0;
+                width: 100%;
+            }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <h1>MySite</h1>
+        <div class="nav-links">
+            <a href="/Home/Index">Ana səhifə</a>
+            <a href="/Contact/Index">Əlaqə</a>
+        </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+        @RenderBody()
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>&copy; 2026 Bütün hüquqlar qorunur</p>
+    </div>
+</body>
+</html>
